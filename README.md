@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a402915-lean
 
 Standalone zero-import Lean `4.37.1` proof of the complete sufficient (`<-`) direction of [OEIS A402915](https://oeis.org/A402915) ([google-deepmind/formal-conjectures#12845](https://github.com/google-deepmind/formal-conjectures/pull/12845)): for **every** factorization `n = r * s` with `r >= 3` and `s >= 3`, there exist two non-congruent (modulo translation and 180-degree rotation) edge-connected `n`-ominoes with identical covariogram at every shift `u in Z x Z`.
